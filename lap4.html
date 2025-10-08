@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lab 4</title>
+<style>
+  table, th, td { border: 1px solid black; border-collapse: collapse; }
+  th, td { padding: 5px; text-align: center; }
+  th { background-color: lightblue; }
+  td:nth-child(1) { background-color: #f9e79f; }
+  td:nth-child(2) { background-color: #aed6f1; }
+  td:nth-child(3) { background-color: #a9dfbf; }
+</style>
+</head>
+<body>
+
+<h2>1. HTML Lists</h2>
+<ul>
+  <li>Fruits
+    <ul>
+      <li>Apple</li>
+      <li>Banana</li>
+      <li>Orange</li>
+    </ul>
+  </li>
+  <li>Vegetables
+    <ul>
+      <li>Carrot</li>
+      <li>Potato</li>
+    </ul>
+  </li>
+</ul>
+
+<h2>2. HTML Form</h2>
+<form>
+  Name: <input type="text" name="name"><br><br>
+  Email: <input type="email" name="email"><br><br>
+  Gender:
+  <input type="radio" name="gender" value="male"> Male
+  <input type="radio" name="gender" value="female"> Female<br><br>
+  Course:
+  <select name="course">
+    <option>HTML</option>
+    <option>CSS</option>
+    <option>JavaScript</option>
+  </select><br><br>
+  <input type="submit" value="Submit">
+</form>
+
+<h2>3. HTML Table</h2>
+<table>
+  <tr>
+    <th rowspan="2">Name</th>
+    <th colspan="2">Scores</th>
+  </tr>
+  <tr>
+    <th>Mid</th>
+    <th>Final</th>
+  </tr>
+  <tr>
+    <td>Ali</td>
+    <td>18</td>
+    <td>40</td>
+  </tr>
+  <tr>
+    <td>Salem</td>
+    <td>15</td>
+    <td>35</td>
+  </tr>
+</table>
+
+</body>
+</html>
